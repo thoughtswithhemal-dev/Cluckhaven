@@ -1,0 +1,6 @@
+{
+  "name": "Cluckhaven",
+  "description": "An interactive cartoon farm simulator that walks through the 21-day chicken egg incubation, candling, and hatching journey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

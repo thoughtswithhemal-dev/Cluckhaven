@@ -1,0 +1,15 @@
+{
+	"appId": "com.cluckhaven.farm",
+	"appName": "Cluckhaven",
+	"webDir": "dist",
+	"backgroundColor": "#FCF8F0",
+	"android": {
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false,
+		"backgroundColor": "#FCF8F0"
+	},
+	"server": {
+		"androidScheme": "https"
+	}
+}
